@@ -1,9 +1,9 @@
 ## Client-side
 
--   [Progressive Enhancement](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/enhancement)
--   [API's research](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/api)
--   [Client-side Component](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/component)
+-   [Progressive Enhancement](https://github.com/svendoejaaren/Front-End-Component/wiki/enhancement)
+-   [API's research](https://github.com/svendoejaaren/Front-End-Component/wiki/api)
+-   [Client-side Component](https://github.com/svendoejaaren/Front-End-Component/wiki/component)
 
 ## Meta
 
--   [Resources](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/resources)
+-   [Resources](https://github.com/svendoejaaren/Front-End-Component/wiki/resources)
